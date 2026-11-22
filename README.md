@@ -4,11 +4,12 @@
 
 ---
 
-> [!IMPORTANT]
+> **❗ Important**
+>
 > **À faire avant la première séance (semaine du 23 novembre 2026)**
 > 1. Avoir un **compte GitHub** et savoir s'y connecter (mot de passe et double authentification).
-> 2. Faire reconnaître son **statut étudiant** sur [GitHub Education](https://education.github.com/discount_requests/application), avec ce même compte.
-> 3. Vers le **18 novembre**, accepter l'invitation à rejoindre l'organisation **`IUTInfoAix-R510-2026`**, reçue sur votre **adresse universitaire** (valable 7 jours), avec ce même compte. Puis ouvrir le [lien d'accueil Classroom 50](https://classroom50.org/IUTInfoAix-R510-2026/r510/onboard) et s'y connecter avec ce même compte.
+> 2. [Ajouter et vérifier son adresse universitaire](https://github.com/settings/emails) sur ce compte (elle peut rester secondaire), puis faire reconnaître son **statut étudiant** sur [GitHub Education](https://education.github.com/discount_requests/application).
+> 3. Accepter l'invitation à rejoindre l'organisation **`IUTInfoAix-R510-2026`**, envoyée le **dimanche 22 novembre** à votre **adresse universitaire** (valable 7 jours), avec ce même compte. Puis ouvrir le [lien d'accueil Classroom 50](https://classroom50.org/IUTInfoAix-R510-2026/r510/onboard) et s'y connecter avec ce même compte.
 > 4. Régler sur <https://github.com/settings/codespaces> une mise en veille de 30 minutes au plus et une durée de conservation de 7 jours.
 >
 > Chaque étape est détaillée dans la section [Environnement technique](#environnement-technique).
@@ -53,7 +54,8 @@ Les autres familles (clé-valeur, colonnes, vectoriel, multi-modèle) sont situ�
 
 ### Apprentissages critiques (AC)
 
-> [!NOTE]
+> **ℹ️ À noter**
+>
 > **Lecture des codes d'apprentissages critiques** : dans le PN BUT Informatique, le code `ACLC.NN` se décompose ainsi :
 > - `L` = niveau (1 = BUT1, 2 = BUT2, 3 = BUT3)
 > - `C` = numéro de la compétence
@@ -104,7 +106,8 @@ Les apprentissages critiques officiellement rattachés à R5.Real.10 :
 
 ### Environnement technique
 
-> [!IMPORTANT]
+> **❗ Important**
+>
 > **Tout le travail se fait dans GitHub Codespaces**, dans le navigateur. Vous n'avez rien à installer, ni sur les postes de l'IUT ni sur votre machine : chaque TP fournit un environnement préconfiguré, bases de données comprises.
 
 - **GitHub Codespaces** : environnement de développement en ligne, sur la machine **2 cœurs** prévue pour le module
@@ -124,7 +127,7 @@ Les codespaces sont décomptés de **votre quota personnel GitHub**, celui du co
 
 Pour que ce quota ait les meilleures chances de suffire jusqu'à la fin du module :
 
-1. **Faites reconnaître votre statut étudiant** sur [GitHub Education](https://education.github.com/discount_requests/application). La validation peut prendre quelques jours : si elle n'est pas arrivée le 23/11, commencez quand même, le quota gratuit suffit pour novembre.
+1. **Faites reconnaître votre statut étudiant** sur [GitHub Education](https://education.github.com/discount_requests/application), après avoir [ajouté et vérifié votre adresse universitaire](https://github.com/settings/emails) sur votre compte GitHub. La validation peut prendre quelques jours : si elle n'est pas arrivée le 23/11, commencez quand même, le quota gratuit suffit pour novembre.
 2. **Gardez la machine 2 cœurs** : une machine 4 cœurs consomme le quota deux fois plus vite.
 3. **Supprimez le codespace d'un TP une fois sa date limite passée**, après avoir vérifié sur github.com que vos derniers commits y sont. La suppression efface les modifications non poussées et le contenu des bases, mais pas les fichiers poussés. Un codespace arrêté continue d'occuper de l'espace de stockage.
 4. Sur <https://github.com/settings/codespaces>, réglez une **mise en veille** de 30 minutes au plus et une **durée de conservation** de 7 jours.
@@ -133,9 +136,9 @@ Le quota se renouvelle chaque mois et il est **commun à tous vos usages de Code
 
 #### Rejoindre l'organisation du module
 
-Vers le **18 novembre 2026**, vous recevrez sur votre **adresse universitaire** une invitation GitHub à rejoindre l'organisation **`IUTInfoAix-R510-2026`**. Sans elle, vous ne pourrez pas récupérer les TP.
+Le **dimanche 22 novembre 2026**, vous avez reçu sur votre **adresse universitaire** une invitation GitHub à rejoindre l'organisation **`IUTInfoAix-R510-2026`**. Sans elle, vous ne pourrez pas récupérer les TP.
 
-- Votre compte GitHub n'a pas besoin d'utiliser votre adresse universitaire. Mais **acceptez l'invitation avec le compte dont vous avez fait reconnaître le statut étudiant** : c'est son quota qui sera décompté.
+- **Acceptez l'invitation avec le compte qui porte votre statut étudiant**, ou qui le portera si la validation est en cours : c'est son quota qui sera décompté. Votre adresse universitaire doit être ajoutée et vérifiée sur ce compte, comme adresse principale ou secondaire.
 - L'invitation est valable **7 jours**. Si elle a expiré ou si vous ne la trouvez pas (pensez aux spams), signalez-le en début de première séance.
 - Une fois l'invitation acceptée, ouvrez le **lien d'accueil Classroom 50** : <https://classroom50.org/IUTInfoAix-R510-2026/r510/onboard>. Connectez-vous avec le même compte GitHub : vous arrivez sur la page de la classe, où apparaîtront les TP.
 
@@ -177,12 +180,13 @@ Chaque séance de TP (S1 à S5) commence par un **point cours** qui présente le
 
 ### Travaux pratiques
 
-> [!IMPORTANT]
-> **Accès aux TP** : chaque séance commence par l'**énoncé en ligne** du TP, lien « Énoncé » du tableau ci-dessous. Il explique comment récupérer votre dépôt et ouvrir votre codespace. Les liens d'acceptation sont dans le même tableau. Chaque TP s'ouvre le lundi de la semaine où il commence, à 8 h : TP1 le 23/11, TP2 et TP3 le 30/11, TP4 le 7/12. Avant, la page indique « This assignment is locked » ; à l'ouverture, le TP apparaît aussi dans votre liste sur Classroom 50. Accepter un TP crée votre dépôt personnel **privé** dans l'organisation `IUTInfoAix-R510-2026`, que vous ouvrez ensuite dans un codespace.
+> **❗ Important**
+>
+> **Accès aux TP** : chaque séance commence par l'**énoncé en ligne** du TP, lien « Énoncé » du tableau ci-dessous. Il explique comment récupérer votre dépôt et ouvrir votre codespace. Les liens d'acceptation sont dans le même tableau. Le TP1 est ouvert depuis le dimanche 22/11 : acceptez-le par son lien, il n'apparaît dans votre liste sur Classroom 50 qu'à partir du lundi 23/11 à 8 h. Les suivants s'ouvrent le lundi de la semaine où ils commencent, à 8 h : TP2 et TP3 le 30/11, TP4 le 7/12. Avant, la page indique « This assignment is locked » ; à l'ouverture, le TP apparaît aussi dans votre liste. Accepter un TP crée votre dépôt personnel **privé** dans l'organisation `IUTInfoAix-R510-2026`, que vous ouvrez ensuite dans un codespace.
 
 | TP | Thème | Séances | Accès |
 |----|-------|---------|-------|
-| **TP1** | MongoDB : documents, CRUD, documents imbriqués, initiation à l'agrégation | S1-S2 (8 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp1/) · Cours [S1](https://iutinfoaix-r510.github.io/cours/s1-ressource-et-mongodb.html), [S2](https://iutinfoaix-r510.github.io/cours/s2-imbrication-tableaux-agregation.html) · [Accepter le TP1](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp1/accept) (ouvert le lun. 23/11 à 8 h) |
+| **TP1** | MongoDB : documents, CRUD, documents imbriqués, initiation à l'agrégation | S1-S2 (8 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp1/) · Cours [S1](https://iutinfoaix-r510.github.io/cours/s1-ressource-et-mongodb.html), [S2](https://iutinfoaix-r510.github.io/cours/s2-imbrication-tableaux-agregation.html) · [Accepter le TP1](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp1/accept) (ouvert depuis le dim. 22/11) |
 | **TP2** | MongoDB : requêtes avancées, fenêtres, pipeline d'agrégation, index, géospatial, pilote Java | S3 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp2/) · Cours [S3](https://iutinfoaix-r510.github.io/cours/s3-requetes-avancees-agregation-index.html) · [Accepter le TP2](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp2/accept) (ouvert le lun. 30/11 à 8 h) |
 | **TP3** | MongoDB : modéliser à partir des requêtes, patterns de conception, `$merge`, séries temporelles et TTL, validation `$jsonSchema`, pilote Java | S4 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp3/) · Cours [S4](https://iutinfoaix-r510.github.io/cours/s4-modelisation-patterns.html) · [Accepter le TP3](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp3/accept) (ouvert le lun. 30/11 à 8 h) |
 | **TP4** | Neo4j : du relationnel au graphe, Cypher, chemins, recommandation | S5 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp4/) · Cours [S5](https://iutinfoaix-r510.github.io/cours/s5-graphe-neo4j-cypher.html) · [Accepter le TP4](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp4/accept) (ouvert le lun. 7/12 à 8 h) |
@@ -282,7 +286,8 @@ La note d'équipe est pondérée pour chaque étudiant. Rien ne s'ajoute à part
 - **Détecteur d'IA** : un filtre de détection d'IA est appliqué au code rendu. Il ne modifie pas directement la note : un résultat suspect déclenche un **entretien** avec l'enseignant, où vous devez expliquer et modifier le code concerné.
 - Le travail livré après S8 et avant la date limite compte pleinement dans la note d'équipe.
 
-> [!NOTE]
+> **ℹ️ À noter**
+>
 > Les deux groupes utilisent les **mêmes grilles** et la **même banque de questions**. Une partie des copies est corrigée par les deux enseignants pour harmoniser les notes.
 
 ---
