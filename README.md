@@ -2,6 +2,8 @@
 
 ## BUT Informatique - 3ème année - Parcours A « Réalisation d'applications : conception, développement, validation » - IUT Aix-Marseille (département Informatique)
 
+🏠 **[Page d'accueil du module](https://iutinfoaix-r510.github.io/)** : tous les liens sur une seule page (énoncés, points cours, projet, Grand Tableau, liens d'acceptation, dates limites).
+
 ---
 
 > **❗ Important**
