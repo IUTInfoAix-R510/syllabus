@@ -217,7 +217,7 @@ Une fois un TP publié, son énoncé n'est plus modifié dans les dépôts déj�
 - **Bonus graphe** : un module **Neo4j** facultatif (le « trésor »), relié aux données MongoDB. Il rapporte des points supplémentaires.
 - **Rendu** : par tag `submit/…` (commande `r510-rendre`), **cinq rendus au plus** ; le dernier poussé avant la date limite est noté.
 - **Questions individuelles et détecteur d'IA** : à la dernière séance, chacun répond à des questions sur le code de son équipe, et un détecteur d'IA est appliqué au code rendu. Les questions individuelles et les contributions pondèrent la note d'équipe pour chaque étudiant ; le détecteur d'IA peut déclencher un entretien (voir [Projet - pondération individuelle](#projet---pondération-individuelle)).
-- Les équipes sont constituées **à l'intérieur de chaque groupe**, avant la séance S6 ; les modalités sont données en séance. Le projet se fait dans un **dépôt d'équipe**. L'énoncé détaillé et le barème complet sont dans l'[énoncé du projet](https://iutinfoaix-r510.github.io/projet/).
+- Les équipes, de **3 personnes** (exceptionnellement 4), se forment librement **à l'intérieur de chaque groupe**. Un premier membre ouvre le lien « Accepter le projet » et crée l'équipe (*Create group*) ; les autres ouvrent le même lien, choisissent l'équipe dans la liste *Join a group* et demandent à la rejoindre (*Ask to join*, puis *Request to join* sur GitHub) ; un membre de l'équipe accepte la demande. Le projet se fait dans un **dépôt d'équipe**. L'énoncé détaillé et le barème complet sont dans l'[énoncé du projet](https://iutinfoaix-r510.github.io/projet/).
 
 ---
 
