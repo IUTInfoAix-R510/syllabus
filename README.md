@@ -190,7 +190,7 @@ Chaque séance de TP (S1 à S5) commence par un **point cours** qui présente le
 | **TP2** | MongoDB : requêtes avancées, fenêtres, pipeline d'agrégation, index, géospatial, pilote Java | S3 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp2/) · Cours [S3](https://iutinfoaix-r510.github.io/cours/s3-requetes-avancees-agregation-index.html) · [Accepter le TP2](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp2/accept) (ouvert le lun. 30/11 à 8 h) |
 | **TP3** | MongoDB : modéliser à partir des requêtes, patterns de conception, `$merge`, séries temporelles et TTL, validation `$jsonSchema`, pilote Java | S4 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp3/) · Cours [S4](https://iutinfoaix-r510.github.io/cours/s4-modelisation-patterns.html) · [Accepter le TP3](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp3/accept) (ouvert le lun. 30/11 à 8 h) |
 | **TP4** | Neo4j : du relationnel au graphe, Cypher, chemins, recommandation | S5 (4 h) | [Énoncé](https://iutinfoaix-r510.github.io/tp4/) · Cours [S5](https://iutinfoaix-r510.github.io/cours/s5-graphe-neo4j-cypher.html) · [Accepter le TP4](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/tp4/accept) (ouvert le lun. 7/12 à 8 h) |
-| **Projet** | Application en équipe : Java, Javalin, MongoDB ; bonus Neo4j | S6-S8 (12 h) | ⏳ À venir |
+| **Projet** | Application en équipe : Java, Javalin, MongoDB ; bonus Neo4j | S6-S8 (12 h) | [Énoncé](https://iutinfoaix-r510.github.io/projet/) · Cours [S6](https://iutinfoaix-r510.github.io/cours/s6-lancement-projet.html), [S7](https://iutinfoaix-r510.github.io/cours/s7-point-etape-projet.html), [S8](https://iutinfoaix-r510.github.io/cours/s8-questions-individuelles.html) · [Accepter le projet](https://classroom50.org/IUTInfoAix-R510-2026/r510/assignments/projet/accept) (ouvert le lun. 7/12 à 8 h) |
 
 Les TP 1 à 4 se font dans des **playgrounds** (fichiers `.mongodb.js` pour MongoDB, `.cypher` pour Neo4j) : chaque exercice a son emplacement, vous y écrivez et exécutez vos requêtes directement dans VS Code. Les TP2 et TP3 se terminent par une partie en Java (pilote MongoDB et Javalin), dans un projet Maven fourni.
 
@@ -210,14 +210,14 @@ Une fois un TP publié, son énoncé n'est plus modifié dans les dépôts déj�
 
 ### Projet (S6-S8)
 
-**Sujet** : présenté au lancement du projet. Le projet se réalise en **équipe**.
+**Sujet** : dans l'[énoncé en ligne du projet](https://iutinfoaix-r510.github.io/projet/), présenté au lancement. Le projet se réalise en **équipe**.
 
 - **Pile technique imposée** : **Java 25** au minimum (la dernière version LTS), Maven par son wrapper (`./mvnw`), **Javalin** (API REST), **MongoDB** (pilote Java), un **serveur MCP** que vous implémentez et qu'un agent IA interroge, front web léger. Un **squelette fonctionnel est fourni** : vous le faites évoluer.
 - **Attendus** : une quête principale commune (modèle de données document justifié, pipelines d'agrégation, index, API REST, outils MCP, tableau de bord) et des quêtes secondaires au choix, chacune avec un indice de difficulté ; une documentation d'architecture.
 - **Bonus graphe** : un module **Neo4j** facultatif (le « trésor »), relié aux données MongoDB. Il rapporte des points supplémentaires.
 - **Rendu** : par tag `submit/…` (commande `r510-rendre`), **cinq rendus au plus** ; le dernier poussé avant la date limite est noté.
 - **Questions individuelles et détecteur d'IA** : à la dernière séance, chacun répond à des questions sur le code de son équipe, et un détecteur d'IA est appliqué au code rendu. Les questions individuelles et les contributions pondèrent la note d'équipe pour chaque étudiant ; le détecteur d'IA peut déclencher un entretien (voir [Projet - pondération individuelle](#projet---pondération-individuelle)).
-- Les équipes sont constituées **à l'intérieur de chaque groupe**, avant la séance S6 ; les modalités sont données en séance. Le projet se fait dans un **dépôt d'équipe**. L'énoncé détaillé et le barème complet sont publiés au lancement du projet.
+- Les équipes sont constituées **à l'intérieur de chaque groupe**, avant la séance S6 ; les modalités sont données en séance. Le projet se fait dans un **dépôt d'équipe**. L'énoncé détaillé et le barème complet sont dans l'[énoncé du projet](https://iutinfoaix-r510.github.io/projet/).
 
 ---
 
@@ -273,7 +273,7 @@ Le poids de chaque TP est proportionnel à son nombre de séances. Chaque TP est
 | Note technique et artistique : qualité technique (20) et aboutissement et cohérence du rendu (15), sur des critères observables | 35 |
 | **Bonus graphe** (module Neo4j, le « trésor ») | jusqu'à +10, note plafonnée à 100 |
 
-Une équipe qui accumule des quêtes difficiles sans cohérence d'ensemble est moins bien notée qu'une équipe qui livre des quêtes simples dans un rendu cohérent : la cohérence multiplie les points des quêtes secondaires. Le détail (formules, critères, cas des binômes) est publié avec l'énoncé du projet.
+Une équipe qui accumule des quêtes difficiles sans cohérence d'ensemble est moins bien notée qu'une équipe qui livre des quêtes simples dans un rendu cohérent : la cohérence multiplie les points des quêtes secondaires. Le détail (formules, critères, cas des binômes) est dans l'[énoncé du projet](https://iutinfoaix-r510.github.io/projet/).
 
 ### Projet - pondération individuelle
 
