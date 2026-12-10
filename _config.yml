@@ -1,3 +1,6 @@
 title: "R5.Real.10 · Syllabus"
 description: "Syllabus du module R5.Real.10, Nouveaux paradigmes de base de données (BUT Informatique, IUT d’Aix-Marseille)"
 lang: fr
+remote_theme: IUTInfoAix-R510/charte
+plugins:
+  - jekyll-remote-theme
