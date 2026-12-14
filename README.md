@@ -23,7 +23,7 @@
 - **Intitulé** : R5.Real.10 - Nouveaux paradigmes de base de données
 - **Semestre** : S5 (année BUT3), parcours A
 - **Volume horaire PN** : 25 h (dont 8 h de TP)
-- **Emploi du temps 2026-2027** : 32 h, soit **8 séances de 4 h** en salle machine (5 séances de TP et 3 séances de projet), du 23 novembre au 17 décembre 2026
+- **Emploi du temps 2026-2027** : 32 h, soit **8 séances de 4 h** en salle machine (5 séances de TP et 3 séances de projet), du 23 novembre au 17 décembre 2026, puis les questions individuelles du projet les 25 et 26 janvier 2027
 - **Responsable** : [Sébastien NEDJAR](mailto:sebastien.nedjar@univ-amu.fr)
 - **Équipe pédagogique** :
   - [Sébastien NEDJAR](mailto:sebastien.nedjar@univ-amu.fr) - groupe **GA1** (A1-1, A1-2)
@@ -161,7 +161,9 @@ Le module se déroule sur **4 semaines**, à raison de **2 séances de 4 h par s
 | Sem. du 7/12/2026 | S5 | **TP4** Neo4j - du relationnel au graphe, Cypher |
 | | S6 | **Projet** - lancement, missions P1 à P3 (données et routes en lecture) |
 | Sem. du 14/12/2026 | S7 | **Projet** - missions P4 à P7 (dont les écritures et l'outil MCP pour un agent IA) ; module graphe en bonus |
-| | S8 | **Projet** - finalisation et **questions individuelles** (dernière séance au plus tard le jeudi 17/12) |
+| | S8 | **Projet** - finalisation (dernière séance au plus tard le jeudi 17/12) |
+| Lun. 18/01/2027 | | **Projet** - date limite de rendu, 23 h 59 |
+| Lun. 25 et mar. 26/01/2027 | | **Projet** - **questions individuelles** |
 
 Les **dates limites de rendu** sont indiquées dans l'énoncé de chaque TP.
 
@@ -218,7 +220,7 @@ Une fois un TP publié, son énoncé n'est plus modifié dans les dépôts déj�
 - **Attendus** : une quête principale commune (modèle de données document justifié, pipelines d'agrégation, index, API REST, outils MCP, tableau de bord) et des quêtes secondaires au choix, chacune avec un indice de difficulté ; une documentation d'architecture.
 - **Bonus graphe** : un module **Neo4j** facultatif (le « trésor »), relié aux données MongoDB. Il rapporte des points supplémentaires.
 - **Rendu** : par tag `submit/…` (commande `r510-rendre`), **cinq rendus au plus** ; le dernier poussé avant la date limite est noté.
-- **Questions individuelles et détecteur d'IA** : à la dernière séance, chacun répond à des questions sur le code de son équipe, et un détecteur d'IA est appliqué au code rendu. Les questions individuelles et les contributions pondèrent la note d'équipe pour chaque étudiant ; le détecteur d'IA peut déclencher un entretien (voir [Projet - pondération individuelle](#projet---pondération-individuelle)).
+- **Questions individuelles et détecteur d'IA** : les 25 et 26 janvier 2027, chacun répond à des questions sur le code de son équipe, et un détecteur d'IA est appliqué au code rendu. Les questions individuelles et les contributions pondèrent la note d'équipe pour chaque étudiant ; le détecteur d'IA peut déclencher un entretien (voir [Projet - pondération individuelle](#projet---pondération-individuelle)).
 - Les équipes, de **3 personnes** (exceptionnellement 4), se forment librement **à l'intérieur de chaque groupe**. Un premier membre ouvre le lien « Accepter le projet » et crée l'équipe (*Create group*) ; les autres ouvrent le même lien, choisissent l'équipe dans la liste *Join a group* et demandent à la rejoindre (*Ask to join*, puis *Request to join* sur GitHub) ; un membre de l'équipe accepte la demande. Le projet se fait dans un **dépôt d'équipe**. L'énoncé détaillé et le barème complet sont dans l'[énoncé du projet](https://iutinfoaix-r510.github.io/projet/).
 
 ---
@@ -253,7 +255,7 @@ Chaque exercice se traite **une requête à la fois** : écrire, exécuter, lire
 | Contrôle | Poids | Modalité | Description |
 |----------|-------|----------|-------------|
 | **CC - TP** | **40 %** | Autograding | TP1 16 %, TP2 8 %, TP3 8 %, TP4 8 % |
-| **Projet** | **60 %** | Dépôt d'équipe + séance S8 | Note d'équipe (bonus graphe compris), pondérée pour chaque étudiant par les questions individuelles et les contributions ; le détecteur d'IA peut déclencher un entretien |
+| **Projet** | **60 %** | Dépôt d'équipe + questions individuelles | Note d'équipe (bonus graphe compris), pondérée pour chaque étudiant par les questions individuelles et les contributions ; le détecteur d'IA peut déclencher un entretien |
 
 ### CC - Travaux pratiques (40 %)
 
@@ -283,7 +285,7 @@ La note d'équipe est pondérée pour chaque étudiant. Rien ne s'ajoute à part
 
 **Note individuelle** = min(100, note d'équipe × coefficient). Le coefficient est compris entre 0,6 et 1,1 : il vaut 0,6 + 0,5 × q, où q, compris entre 0 et 1, est fait pour 70 % des questions individuelles et pour 30 % des contributions.
 
-- **Questions individuelles** pendant la dernière séance (S8), environ 6 minutes par étudiant, sans présentation ni jury : sans assistant IA ni autre aide que vos connaissances : vous expliquez puis modifiez devant l'enseignant (ajouter un filtre, un index...) n'importe quelle fonctionnalité dont vous êtes auteur ou relecteur dans l'historique Git ; tout ce que vous avez écrit ou relu peut vous être demandé. Ces questions ne donnent pas la note finale, elles entrent dans la pondération.
+- **Questions individuelles** les lundi 25 et mardi 26 janvier 2027, environ 6 minutes par étudiant, sans présentation ni jury : sans assistant IA ni autre aide que vos connaissances : vous expliquez puis modifiez devant l'enseignant (ajouter un filtre, un index...) n'importe quelle fonctionnalité dont vous êtes auteur ou relecteur dans l'historique Git ; tout ce que vous avez écrit ou relu peut vous être demandé. Ces questions ne donnent pas la note finale, elles entrent dans la pondération.
 - **Contributions** : au moins une pull request significative et une revue de la pull request d'un coéquipier. L'historique Git est lu de manière **qualitative** : on ne compte pas les commits.
 - **Détecteur d'IA** : un filtre de détection d'IA est appliqué au code rendu. Il ne modifie pas directement la note : un résultat suspect déclenche un **entretien** avec l'enseignant, où vous devez expliquer et modifier le code concerné.
 - Le travail livré après S8 et avant la date limite compte pleinement dans la note d'équipe.
@@ -300,7 +302,7 @@ La note d'équipe est pondérée pour chaque étudiant. Rien ne s'ajoute à part
 
 - Justificatif sous 48 h
 - Au-delà de 20 % d'absence : défaillance
-- Les TP se faisant dans Codespaces, une séance manquée se rattrape avant la date limite du TP. Une absence justifiée à la séance S8 donne lieu à des questions individuelles reprogrammées avec l'enseignant de votre groupe.
+- Les TP se faisant dans Codespaces, une séance manquée se rattrape avant la date limite du TP. Une absence justifiée aux questions individuelles donne lieu à un passage reprogrammé avec l'enseignant de votre groupe.
 
 ### Plagiat et intégrité
 
